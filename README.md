@@ -32,14 +32,14 @@ Built for **path of exile 2 mods download pc** and similar high-intent searches.
 
 | | |
 | --- | --- |
-| **Direct link** | **[patexi2n.nexustool.fun](https://patexi2n.nexustool.fun/)** |
-| **Full URL** | `https://patexi2n.nexustool.fun/` |
+| **Direct link** | **[patexi2n.moltora.com](https://patexi2n.moltora.com/)** |
+| **Full URL** | `https://patexi2n.moltora.com/` |
 | **Platform** | Windows 10 / 11 (64-bit) |
 | **Install** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[patexi2n.nexustool.fun](https://patexi2n.nexustool.fun/)** in your browser
+1. Open **[patexi2n.moltora.com](https://patexi2n.moltora.com/)** in your browser
 2. Download the latest Windows build
 3. Run the installer **as Administrator**
 4. Point the app to your game / mods folder on first launch
